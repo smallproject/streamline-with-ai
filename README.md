@@ -1,5 +1,3 @@
-# streamline-with-ai
-
 # Streamline Daily Activities with AI Assistance
 
 This repository documents a school research project exploring how artificial intelligence (AI) tools can optimize and simplify everyday routines. The focus is on identifying, evaluating, and recommending AI-powered solutions that support productivity, organization, and personal well-being.
